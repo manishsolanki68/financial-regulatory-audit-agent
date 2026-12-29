@@ -17,14 +17,11 @@ An enterprise **Hybrid Document RAG & Deterministic Python Math Audit Agent** en
 
 ## App Preview
 
-<img width="1360" height="603" alt="image" src="https://github.com/user-attachments/assets/7a33f668-09bc-42e7-b198-ca50abf9dd8b" />
-<img width="1364" height="569" alt="image" src="https://github.com/user-attachments/assets/98e9ba2d-5a86-4832-9530-c109c0861b28" />
-<img width="1357" height="511" alt="image" src="https://github.com/user-attachments/assets/0808d571-430d-4104-81f7-cce3deccf8f3" />
-<img width="1349" height="559" alt="image" src="https://github.com/user-attachments/assets/893d201d-c8ed-4c1b-bd2a-739281182bd2" />
-<img width="1358" height="562" alt="image" src="https://github.com/user-attachments/assets/c801397a-5b51-4278-b766-73e85005dac9" />
-<img width="1356" height="532" alt="image" src="https://github.com/user-attachments/assets/80d5ccfc-4403-439a-bca6-cf708b6e8caf" />
-
-
+<img width="1348" height="561" alt="image" src="https://github.com/user-attachments/assets/b4c7ec04-032d-451c-b18e-57af3e8fc2cc" />
+<img width="1359" height="534" alt="image" src="https://github.com/user-attachments/assets/8e58f0b9-790d-432e-8404-4968ca5de180" />
+<img width="1358" height="523" alt="image" src="https://github.com/user-attachments/assets/74b295a2-2ee8-49ee-9e04-417056f619c7" />
+<img width="1352" height="541" alt="image" src="https://github.com/user-attachments/assets/3ca1d871-fb56-469b-8e26-470c9286e672" />
+<img width="1358" height="456" alt="image" src="https://github.com/user-attachments/assets/97d6eab3-e966-4ee8-8bd4-00f044da80e0" />
 
 ## Architecture
 
