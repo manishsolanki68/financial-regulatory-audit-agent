@@ -7,11 +7,19 @@
 
 An enterprise **Hybrid Document RAG & Deterministic Python Math Audit Agent** engineered for banking, consulting, and pharma regulatory compliance workflows. It parses multi-page PDF balance sheets into structured Markdown tables with exact page numbers, retrieves evidence via **BM25 + Vector Reciprocal Rank Fusion (RRF)**, and executes **all arithmetic in a safe Python AST sandbox** so LLMs never hallucinate financial ratios.
 
-> **Live Demo:** [Add your Streamlit Cloud URL here](https://financial-regulatory-audit-agent.streamlit.app/)  
+> **Live Demo:** [Open Live Streamlit App](https://financial-regulatory-audit-agent.streamlit.app/)  
 > **Optional Hugging Face Corpus:** [Hugging Face Hub — financial-audit-rag-index](https://huggingface.co/manishsolanki68/financial-audit-rag-index)
 
 ## App Preview
-*(Add 2 screenshots of your live app here after deployment: Audit Memo + Verified Python Math Log.)*
+
+<img width="1360" height="603" alt="image" src="https://github.com/user-attachments/assets/7a33f668-09bc-42e7-b198-ca50abf9dd8b" />
+<img width="1364" height="569" alt="image" src="https://github.com/user-attachments/assets/98e9ba2d-5a86-4832-9530-c109c0861b28" />
+<img width="1357" height="511" alt="image" src="https://github.com/user-attachments/assets/0808d571-430d-4104-81f7-cce3deccf8f3" />
+<img width="1349" height="559" alt="image" src="https://github.com/user-attachments/assets/893d201d-c8ed-4c1b-bd2a-739281182bd2" />
+<img width="1358" height="562" alt="image" src="https://github.com/user-attachments/assets/c801397a-5b51-4278-b766-73e85005dac9" />
+<img width="1356" height="532" alt="image" src="https://github.com/user-attachments/assets/80d5ccfc-4403-439a-bca6-cf708b6e8caf" />
+
+
 
 ## Architecture
 
