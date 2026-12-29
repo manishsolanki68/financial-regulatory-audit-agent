@@ -10,6 +10,11 @@ An enterprise **Hybrid Document RAG & Deterministic Python Math Audit Agent** en
 > **Live Demo:** [Open Live Streamlit App](https://financial-regulatory-audit-agent.streamlit.app/)  
 > **Optional Hugging Face Corpus:** [Hugging Face Hub — financial-audit-rag-index](https://huggingface.co/manishsolanki68/financial-audit-rag-index)
 
+## Indexed Real-World Corpus
+- **HDFC Bank Annual Report FY2024-25** (Financial statements, CRAR, NPA tables)
+- **Reliance Industries Annual Report FY2024-25** (Consolidated revenue, profit, balance sheet tables)
+- **IFSCA Banking Regulation Circular** (Prudential & compliance requirements)
+
 ## App Preview
 
 <img width="1360" height="603" alt="image" src="https://github.com/user-attachments/assets/7a33f668-09bc-42e7-b198-ca50abf9dd8b" />
