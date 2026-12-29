@@ -56,9 +56,9 @@ if "uploaded_names" not in st.session_state:
 with st.sidebar:
     st.header("Sample Audit Questions")
     sample_questions = [
-        "Compare the Debt-to-Equity ratio, Net Profit Margin, and Tier-1 CAR of ApexBank vs SterlingFin in FY2025 and check compliance against the regulatory circular.",
-        "Check whether ApexBank and SterlingFin meet the minimum Current Ratio of 1.25x and explain any compliance flags.",
-        "Calculate ApexBank's YoY Revenue and Net Profit growth rate from FY2024 to FY2025 with exact page citations.",
+        "Compare HDFC Bank's and Reliance Industries' FY2024-25 Net Profit and Revenue growth YoY using exact table figures and page citations.",
+        "Extract HDFC Bank's Capital Adequacy Ratio (CRAR / Tier-1), Gross NPA, and Net NPA in FY2024-25 and verify the figures.",
+        "Summarize the key prudential, capital, and compliance requirements in the IFSCA Banking Regulation Circular with exact page citations.",
     ]
     for idx, q_text in enumerate(sample_questions):
         if st.button(q_text[:68] + "...", key=f"audit_q_{idx}", use_container_width=True):
