@@ -7,7 +7,7 @@
 
 An enterprise **Hybrid Document RAG & Deterministic Python Math Audit Agent** engineered for banking, consulting, and pharma regulatory compliance workflows. It parses multi-page PDF balance sheets into structured Markdown tables with exact page numbers, retrieves evidence via **BM25 + Vector Reciprocal Rank Fusion (RRF)**, and executes **all arithmetic in a safe Python AST sandbox** so LLMs never hallucinate financial ratios.
 
-> **Live Demo:** [Add your Streamlit Cloud URL here](https://share.streamlit.io/)  
+> **Live Demo:** [Add your Streamlit Cloud URL here](https://financial-regulatory-audit-agent.streamlit.app/)  
 > **Optional Hugging Face Corpus:** [Hugging Face Hub — financial-audit-rag-index](https://huggingface.co/manishsolanki68/financial-audit-rag-index)
 
 ## App Preview
